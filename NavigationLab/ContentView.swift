@@ -55,6 +55,12 @@ struct ContentView: View {
                     Image(systemName: "arrow.triangle.branch")
                     Text("Nav Demo")
                 }
+
+            StateDemoNavigation()
+                .tabItem {
+                    Image(systemName: "cpu")
+                    Text("State")
+                }
         }
     }
 }

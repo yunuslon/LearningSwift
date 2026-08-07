@@ -70,9 +70,11 @@ TabView {
 | `const [x, setX] = useState()` | `@State private var x = ...` |
 | Parent → child (props) | `let item: Item` |
 | Child → parent (callback) | `@Binding var value: Type` |
-| Global store (Context/Redux) | `@Observable` / `@EnvironmentObject` |
+| Global store (Context/Redux) | `@Observable` / `@Environment` |
 | `useEffect` (mount) | `.onAppear { }` / `.task { }` |
 | `key` prop di list | `Identifiable` (wajib punya `id`) |
+
+> Detail lengkap state management: lihat **[STATE_README.md](./STATE_README.md)** dan **[STATE_CHEATSHEET.md](./STATE_CHEATSHEET.md)**
 
 ## Aturan Penting
 
