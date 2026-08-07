@@ -32,6 +32,12 @@ struct ContentView: View {
                     Text("Home")
                 }
 
+            StorageDemoNavigation()
+                .tabItem {
+                    Image(systemName: "internaldrive")
+                    Text("Storage")
+                }
+
             ExploreNavigation()
                 .tabItem {
                     Image(systemName: "safari.fill")
@@ -46,7 +52,9 @@ struct ContentView: View {
 
             SheetDemoView()
                 .tabItem {
-                    Image(systemName: "rectangle.portrait.on.rectangle.portrait")
+                    Image(
+                        systemName: "rectangle.portrait.on.rectangle.portrait"
+                    )
                     Text("Sheets")
                 }
 
