@@ -23,6 +23,11 @@ struct ContentView: View {
             // Setiap TAB adalah "root screen" yang berdiri sendiri.
             // PENTING: tiap tab membungkus screen-nya dengan NavigationStack SENDIRI.
             // ~ Analog: tiap tab punya Stack.Navigator sendiri di React Navigation.
+            StateDemoNavigation()
+                .tabItem {
+                    Image(systemName: "cpu")
+                    Text("State")
+                }
             HomeNavigation()
                 // .tabItem mendefinisikan icon + label di tab bar.
                 // ~ Analog dengan tabBarIcon + tabBarLabel.
@@ -54,12 +59,6 @@ struct ContentView: View {
                 .tabItem {
                     Image(systemName: "arrow.triangle.branch")
                     Text("Nav Demo")
-                }
-
-            StateDemoNavigation()
-                .tabItem {
-                    Image(systemName: "cpu")
-                    Text("State")
                 }
         }
     }

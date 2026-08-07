@@ -6,18 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		85D7BDE03022E86700913938 /* CHEATSHEET.md in Resources */ = {isa = PBXBuildFile; fileRef = 85D7BDDE3022E86700913938 /* CHEATSHEET.md */; };
-		85D7BDE13022E86700913938 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 85D7BDDF3022E86700913938 /* README.md */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
 		85D7BD5530223B0A00913938 /* NavigationLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NavigationLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		85D7BDDE3022E86700913938 /* CHEATSHEET.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHEATSHEET.md; sourceTree = "<group>"; };
-		85D7BDDF3022E86700913938 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		85A71AC03026042600F7BA74 /* Doc */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Doc;
+			sourceTree = "<group>";
+		};
 		85D7BD7A30223C9F00913938 /* NavigationLab */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = NavigationLab;
@@ -39,8 +37,7 @@
 		85D7BD4C30223B0A00913938 = {
 			isa = PBXGroup;
 			children = (
-				85D7BDDE3022E86700913938 /* CHEATSHEET.md */,
-				85D7BDDF3022E86700913938 /* README.md */,
+				85A71AC03026042600F7BA74 /* Doc */,
 				85D7BD7A30223C9F00913938 /* NavigationLab */,
 				85D7BD5630223B0A00913938 /* Products */,
 			);
@@ -70,6 +67,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				85A71AC03026042600F7BA74 /* Doc */,
 				85D7BD7A30223C9F00913938 /* NavigationLab */,
 			);
 			name = NavigationLab;
@@ -118,8 +116,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				85D7BDE03022E86700913938 /* CHEATSHEET.md in Resources */,
-				85D7BDE13022E86700913938 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
