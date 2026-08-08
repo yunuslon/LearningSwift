@@ -23,6 +23,11 @@ struct ContentView: View {
             // Setiap TAB adalah "root screen" yang berdiri sendiri.
             // PENTING: tiap tab membungkus screen-nya dengan NavigationStack SENDIRI.
             // ~ Analog: tiap tab punya Stack.Navigator sendiri di React Navigation.
+            NetworkDemoNavigation()
+                .tabItem {
+                    Image(systemName: "network")
+                    Text("Network")
+                }
             HomeNavigation()
                 // .tabItem mendefinisikan icon + label di tab bar.
                 // ~ Analog dengan tabBarIcon + tabBarLabel.

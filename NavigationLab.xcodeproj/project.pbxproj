@@ -39,6 +39,15 @@
 		85A71A743025FC1A00F7BA74 /* CodableDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A733025FC1A00F7BA74 /* CodableDemoView.swift */; };
 		85A71A763025FC5100F7BA74 /* TodoListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A753025FC5100F7BA74 /* TodoListView.swift */; };
 		85A71A783025FC8600F7BA74 /* StorageDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A773025FC8600F7BA74 /* StorageDemoNavigation.swift */; };
+		85A71AE23027998300F7BA74 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AE13027998300F7BA74 /* Post.swift */; };
+		85A71AE4302799B100F7BA74 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AE3302799B100F7BA74 /* User.swift */; };
+		85A71AE6302799FA00F7BA74 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AE5302799FA00F7BA74 /* APIService.swift */; };
+		85A71AE930279CC600F7BA74 /* PostViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AE830279CC600F7BA74 /* PostViewModel.swift */; };
+		85A71AEB30279F8200F7BA74 /* UsersViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AEA30279F8200F7BA74 /* UsersViewModel.swift */; };
+		85A71AEE30279FCD00F7BA74 /* PostListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AED30279FCD00F7BA74 /* PostListView.swift */; };
+		85A71AF23027A01D00F7BA74 /* PostDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AF13027A01D00F7BA74 /* PostDetailView.swift */; };
+		85A71AF43027A08D00F7BA74 /* UserListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AF33027A08D00F7BA74 /* UserListView.swift */; };
+		85A71AF63027A0AF00F7BA74 /* NetworkDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AF53027A0AF00F7BA74 /* NetworkDemoNavigation.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -74,6 +83,15 @@
 		85A71A733025FC1A00F7BA74 /* CodableDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodableDemoView.swift; sourceTree = "<group>"; };
 		85A71A753025FC5100F7BA74 /* TodoListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoListView.swift; sourceTree = "<group>"; };
 		85A71A773025FC8600F7BA74 /* StorageDemoNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageDemoNavigation.swift; sourceTree = "<group>"; };
+		85A71AE13027998300F7BA74 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		85A71AE3302799B100F7BA74 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		85A71AE5302799FA00F7BA74 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		85A71AE830279CC600F7BA74 /* PostViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostViewModel.swift; sourceTree = "<group>"; };
+		85A71AEA30279F8200F7BA74 /* UsersViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsersViewModel.swift; sourceTree = "<group>"; };
+		85A71AED30279FCD00F7BA74 /* PostListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListView.swift; sourceTree = "<group>"; };
+		85A71AF13027A01D00F7BA74 /* PostDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDetailView.swift; sourceTree = "<group>"; };
+		85A71AF33027A08D00F7BA74 /* UserListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListView.swift; sourceTree = "<group>"; };
+		85A71AF53027A0AF00F7BA74 /* NetworkDemoNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkDemoNavigation.swift; sourceTree = "<group>"; };
 		85D7BD5530223B0A00913938 /* NavigationLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NavigationLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -105,6 +123,8 @@
 				85A71A313025FAD200F7BA74 /* Step.swift */,
 				85A71A693025FB3600F7BA74 /* UserProfile.swift */,
 				85A71A6B3025FB5D00F7BA74 /* TodoItem.swift */,
+				85A71AE13027998300F7BA74 /* Post.swift */,
+				85A71AE3302799B100F7BA74 /* User.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -170,6 +190,7 @@
 		85A71A4B3025FAD200F7BA74 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				85A71AEC30279FB400F7BA74 /* NetworkDemo */,
 				85A71A703025FBBB00F7BA74 /* StorageDemo */,
 				85A71A343025FAD200F7BA74 /* Home */,
 				85A71A373025FAD200F7BA74 /* Items */,
@@ -186,6 +207,7 @@
 		85A71A4F3025FAD200F7BA74 /* NavigationLab */ = {
 			isa = PBXGroup;
 			children = (
+				85A71AE730279CAB00F7BA74 /* ViewModels */,
 				85A71A6D3025FB7B00F7BA74 /* Services */,
 				85A71A323025FAD200F7BA74 /* Models */,
 				85A71A4B3025FAD200F7BA74 /* Views */,
@@ -200,6 +222,7 @@
 			isa = PBXGroup;
 			children = (
 				85A71A6E3025FB9000F7BA74 /* StorageService.swift */,
+				85A71AE5302799FA00F7BA74 /* APIService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -213,6 +236,26 @@
 				85A71A773025FC8600F7BA74 /* StorageDemoNavigation.swift */,
 			);
 			path = StorageDemo;
+			sourceTree = "<group>";
+		};
+		85A71AE730279CAB00F7BA74 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				85A71AE830279CC600F7BA74 /* PostViewModel.swift */,
+				85A71AEA30279F8200F7BA74 /* UsersViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		85A71AEC30279FB400F7BA74 /* NetworkDemo */ = {
+			isa = PBXGroup;
+			children = (
+				85A71AED30279FCD00F7BA74 /* PostListView.swift */,
+				85A71AF13027A01D00F7BA74 /* PostDetailView.swift */,
+				85A71AF33027A08D00F7BA74 /* UserListView.swift */,
+				85A71AF53027A0AF00F7BA74 /* NetworkDemoNavigation.swift */,
+			);
+			path = NetworkDemo;
 			sourceTree = "<group>";
 		};
 		85D7BD4C30223B0A00913938 = {
@@ -307,10 +350,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				85A71AE6302799FA00F7BA74 /* APIService.swift in Sources */,
 				85A71A783025FC8600F7BA74 /* StorageDemoNavigation.swift in Sources */,
 				85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */,
 				85A71A513025FAD200F7BA74 /* CounterStore.swift in Sources */,
 				85A71A763025FC5100F7BA74 /* TodoListView.swift in Sources */,
+				85A71AF63027A0AF00F7BA74 /* NetworkDemoNavigation.swift in Sources */,
 				85A71A523025FAD200F7BA74 /* Item.swift in Sources */,
 				85A71A533025FAD200F7BA74 /* Step.swift in Sources */,
 				85A71A543025FAD200F7BA74 /* HomeDetailView.swift in Sources */,
@@ -318,26 +363,33 @@
 				85A71A563025FAD200F7BA74 /* ItemListView.swift in Sources */,
 				85A71A6F3025FB9000F7BA74 /* StorageService.swift in Sources */,
 				85A71A573025FAD200F7BA74 /* ProgrammaticNavView.swift in Sources */,
+				85A71AE23027998300F7BA74 /* Post.swift in Sources */,
 				85A71A583025FAD200F7BA74 /* StepView.swift in Sources */,
 				85A71A593025FAD200F7BA74 /* FilterView.swift in Sources */,
+				85A71AE930279CC600F7BA74 /* PostViewModel.swift in Sources */,
 				85A71A5A3025FAD200F7BA74 /* ItemModalView.swift in Sources */,
 				85A71A5B3025FAD200F7BA74 /* SheetDemoView.swift in Sources */,
 				85A71A5C3025FAD200F7BA74 /* SimpleModalView.swift in Sources */,
+				85A71AF23027A01D00F7BA74 /* PostDetailView.swift in Sources */,
 				85A71A5D3025FAD200F7BA74 /* BindingDemoView.swift in Sources */,
 				85A71A5E3025FAD200F7BA74 /* EnvironmentDemoView.swift in Sources */,
 				85A71A5F3025FAD200F7BA74 /* LocalStateView.swift in Sources */,
 				85A71A603025FAD200F7BA74 /* ObservableStoreView.swift in Sources */,
 				85A71A613025FAD200F7BA74 /* StateDemoNavigation.swift in Sources */,
+				85A71AF43027A08D00F7BA74 /* UserListView.swift in Sources */,
 				85A71A623025FAD200F7BA74 /* ExploreNavigation.swift in Sources */,
+				85A71AEB30279F8200F7BA74 /* UsersViewModel.swift in Sources */,
 				85A71A633025FAD200F7BA74 /* HomeNavigation.swift in Sources */,
 				85A71A643025FAD200F7BA74 /* ProfileView.swift in Sources */,
 				85A71A653025FAD200F7BA74 /* SettingsView.swift in Sources */,
+				85A71AEE30279FCD00F7BA74 /* PostListView.swift in Sources */,
 				85A71A6A3025FB3600F7BA74 /* UserProfile.swift in Sources */,
 				85A71A743025FC1A00F7BA74 /* CodableDemoView.swift in Sources */,
 				85A71A663025FAD200F7BA74 /* ContentView.swift in Sources */,
 				85A71A723025FBCC00F7BA74 /* AppStorageDemoView.swift in Sources */,
 				85A71A6C3025FB5D00F7BA74 /* TodoItem.swift in Sources */,
 				85A71A673025FAD200F7BA74 /* NavigationLabApp.swift in Sources */,
+				85A71AE4302799B100F7BA74 /* User.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
