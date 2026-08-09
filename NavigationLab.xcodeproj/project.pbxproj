@@ -48,6 +48,13 @@
 		85A71AF23027A01D00F7BA74 /* PostDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AF13027A01D00F7BA74 /* PostDetailView.swift */; };
 		85A71AF43027A08D00F7BA74 /* UserListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AF33027A08D00F7BA74 /* UserListView.swift */; };
 		85A71AF63027A0AF00F7BA74 /* NetworkDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71AF53027A0AF00F7BA74 /* NetworkDemoNavigation.swift */; };
+		85A71C193028EC6300F7BA74 /* StacksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71C183028EC6300F7BA74 /* StacksView.swift */; };
+		85A71C1B3028ECB100F7BA74 /* FrameSizing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71C1A3028ECB100F7BA74 /* FrameSizing.swift */; };
+		85A71C1D3028ECD300F7BA74 /* GridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71C1C3028ECD300F7BA74 /* GridView.swift */; };
+		85A71C1F3028ED1D00F7BA74 /* GeometryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71C1E3028ED1D00F7BA74 /* GeometryView.swift */; };
+		85A71C213028ED3E00F7BA74 /* ScrollLayoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71C203028ED3E00F7BA74 /* ScrollLayoutView.swift */; };
+		85A71C233028ED8D00F7BA74 /* OverlayBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71C223028ED8D00F7BA74 /* OverlayBackgroundView.swift */; };
+		85A71C253028EDB300F7BA74 /* LayoutDemoNavigatio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71C243028EDB300F7BA74 /* LayoutDemoNavigatio.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -92,6 +99,13 @@
 		85A71AF13027A01D00F7BA74 /* PostDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDetailView.swift; sourceTree = "<group>"; };
 		85A71AF33027A08D00F7BA74 /* UserListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListView.swift; sourceTree = "<group>"; };
 		85A71AF53027A0AF00F7BA74 /* NetworkDemoNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkDemoNavigation.swift; sourceTree = "<group>"; };
+		85A71C183028EC6300F7BA74 /* StacksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StacksView.swift; sourceTree = "<group>"; };
+		85A71C1A3028ECB100F7BA74 /* FrameSizing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameSizing.swift; sourceTree = "<group>"; };
+		85A71C1C3028ECD300F7BA74 /* GridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridView.swift; sourceTree = "<group>"; };
+		85A71C1E3028ED1D00F7BA74 /* GeometryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometryView.swift; sourceTree = "<group>"; };
+		85A71C203028ED3E00F7BA74 /* ScrollLayoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollLayoutView.swift; sourceTree = "<group>"; };
+		85A71C223028ED8D00F7BA74 /* OverlayBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayBackgroundView.swift; sourceTree = "<group>"; };
+		85A71C243028EDB300F7BA74 /* LayoutDemoNavigatio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutDemoNavigatio.swift; sourceTree = "<group>"; };
 		85D7BD5530223B0A00913938 /* NavigationLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NavigationLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -190,6 +204,7 @@
 		85A71A4B3025FAD200F7BA74 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				85A71C173028EC3600F7BA74 /* LayoutDemo */,
 				85A71AEC30279FB400F7BA74 /* NetworkDemo */,
 				85A71A703025FBBB00F7BA74 /* StorageDemo */,
 				85A71A343025FAD200F7BA74 /* Home */,
@@ -256,6 +271,20 @@
 				85A71AF53027A0AF00F7BA74 /* NetworkDemoNavigation.swift */,
 			);
 			path = NetworkDemo;
+			sourceTree = "<group>";
+		};
+		85A71C173028EC3600F7BA74 /* LayoutDemo */ = {
+			isa = PBXGroup;
+			children = (
+				85A71C183028EC6300F7BA74 /* StacksView.swift */,
+				85A71C1A3028ECB100F7BA74 /* FrameSizing.swift */,
+				85A71C1C3028ECD300F7BA74 /* GridView.swift */,
+				85A71C1E3028ED1D00F7BA74 /* GeometryView.swift */,
+				85A71C203028ED3E00F7BA74 /* ScrollLayoutView.swift */,
+				85A71C223028ED8D00F7BA74 /* OverlayBackgroundView.swift */,
+				85A71C243028EDB300F7BA74 /* LayoutDemoNavigatio.swift */,
+			);
+			path = LayoutDemo;
 			sourceTree = "<group>";
 		};
 		85D7BD4C30223B0A00913938 = {
@@ -350,6 +379,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				85A71C1D3028ECD300F7BA74 /* GridView.swift in Sources */,
 				85A71AE6302799FA00F7BA74 /* APIService.swift in Sources */,
 				85A71A783025FC8600F7BA74 /* StorageDemoNavigation.swift in Sources */,
 				85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */,
@@ -359,13 +389,16 @@
 				85A71A523025FAD200F7BA74 /* Item.swift in Sources */,
 				85A71A533025FAD200F7BA74 /* Step.swift in Sources */,
 				85A71A543025FAD200F7BA74 /* HomeDetailView.swift in Sources */,
+				85A71C193028EC6300F7BA74 /* StacksView.swift in Sources */,
 				85A71A553025FAD200F7BA74 /* ItemDetailView.swift in Sources */,
 				85A71A563025FAD200F7BA74 /* ItemListView.swift in Sources */,
+				85A71C233028ED8D00F7BA74 /* OverlayBackgroundView.swift in Sources */,
 				85A71A6F3025FB9000F7BA74 /* StorageService.swift in Sources */,
 				85A71A573025FAD200F7BA74 /* ProgrammaticNavView.swift in Sources */,
 				85A71AE23027998300F7BA74 /* Post.swift in Sources */,
 				85A71A583025FAD200F7BA74 /* StepView.swift in Sources */,
 				85A71A593025FAD200F7BA74 /* FilterView.swift in Sources */,
+				85A71C253028EDB300F7BA74 /* LayoutDemoNavigatio.swift in Sources */,
 				85A71AE930279CC600F7BA74 /* PostViewModel.swift in Sources */,
 				85A71A5A3025FAD200F7BA74 /* ItemModalView.swift in Sources */,
 				85A71A5B3025FAD200F7BA74 /* SheetDemoView.swift in Sources */,
@@ -374,6 +407,7 @@
 				85A71A5D3025FAD200F7BA74 /* BindingDemoView.swift in Sources */,
 				85A71A5E3025FAD200F7BA74 /* EnvironmentDemoView.swift in Sources */,
 				85A71A5F3025FAD200F7BA74 /* LocalStateView.swift in Sources */,
+				85A71C213028ED3E00F7BA74 /* ScrollLayoutView.swift in Sources */,
 				85A71A603025FAD200F7BA74 /* ObservableStoreView.swift in Sources */,
 				85A71A613025FAD200F7BA74 /* StateDemoNavigation.swift in Sources */,
 				85A71AF43027A08D00F7BA74 /* UserListView.swift in Sources */,
@@ -388,6 +422,8 @@
 				85A71A663025FAD200F7BA74 /* ContentView.swift in Sources */,
 				85A71A723025FBCC00F7BA74 /* AppStorageDemoView.swift in Sources */,
 				85A71A6C3025FB5D00F7BA74 /* TodoItem.swift in Sources */,
+				85A71C1F3028ED1D00F7BA74 /* GeometryView.swift in Sources */,
+				85A71C1B3028ECB100F7BA74 /* FrameSizing.swift in Sources */,
 				85A71A673025FAD200F7BA74 /* NavigationLabApp.swift in Sources */,
 				85A71AE4302799B100F7BA74 /* User.swift in Sources */,
 			);
