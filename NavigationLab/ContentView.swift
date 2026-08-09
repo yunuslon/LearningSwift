@@ -79,6 +79,12 @@ struct ContentView: View {
                     Image(systemName: "cpu")
                     Text("State")
                 }
+
+            ListFormDemoNavigation()
+                .tabItem {
+                    Image(systemName: "list.bullet.rectangle")
+                    Text("List/Form")
+                }
         }
     }
 }
