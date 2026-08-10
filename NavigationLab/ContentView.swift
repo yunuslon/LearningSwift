@@ -34,6 +34,12 @@ struct ContentView: View {
                     Image(systemName: "sparkles")
                     Text("Animate")
                 }
+
+            ComponentsDemoNavigation()
+                .tabItem {
+                    Image(systemName: "puzzlepiece")
+                    Text("Components")
+                }
             LayoutDemoNavigation()
                 .tabItem {
                     Image(systemName: "rectangle.3.group")
