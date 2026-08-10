@@ -7,6 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		85113833302A2E6400FCD8B0 /* ToastDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113831302A2E6400FCD8B0 /* ToastDemoView.swift */; };
+		85113834302A2E6400FCD8B0 /* LoadingDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113830302A2E6400FCD8B0 /* LoadingDemoView.swift */; };
+		85113835302A2E6400FCD8B0 /* FeedbackDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511382F302A2E6400FCD8B0 /* FeedbackDemoNavigation.swift */; };
+		85113836302A2E6400FCD8B0 /* AlertDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511382E302A2E6400FCD8B0 /* AlertDemoView.swift */; };
+		8511383D302A2EAE00FCD8B0 /* SearchableListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511383A302A2EAE00FCD8B0 /* SearchableListView.swift */; };
+		8511383E302A2EAE00FCD8B0 /* SwipeActionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511383B302A2EAE00FCD8B0 /* SwipeActionsView.swift */; };
+		8511383F302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113839302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift */; };
+		85113840302A2EAE00FCD8B0 /* EditableListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113837302A2EAE00FCD8B0 /* EditableListView.swift */; };
+		85113841302A2EAE00FCD8B0 /* FormDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113838302A2EAE00FCD8B0 /* FormDemoView.swift */; };
 		85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2E3025FAD200F7BA74 /* CartStore.swift */; };
 		85A71A513025FAD200F7BA74 /* CounterStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2F3025FAD200F7BA74 /* CounterStore.swift */; };
 		85A71A523025FAD200F7BA74 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A303025FAD200F7BA74 /* Item.swift */; };
@@ -58,6 +67,15 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		8511382E302A2E6400FCD8B0 /* AlertDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertDemoView.swift; sourceTree = "<group>"; };
+		8511382F302A2E6400FCD8B0 /* FeedbackDemoNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackDemoNavigation.swift; sourceTree = "<group>"; };
+		85113830302A2E6400FCD8B0 /* LoadingDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingDemoView.swift; sourceTree = "<group>"; };
+		85113831302A2E6400FCD8B0 /* ToastDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastDemoView.swift; sourceTree = "<group>"; };
+		85113837302A2EAE00FCD8B0 /* EditableListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditableListView.swift; sourceTree = "<group>"; };
+		85113838302A2EAE00FCD8B0 /* FormDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormDemoView.swift; sourceTree = "<group>"; };
+		85113839302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListFormDemoNavigation.swift; sourceTree = "<group>"; };
+		8511383A302A2EAE00FCD8B0 /* SearchableListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchableListView.swift; sourceTree = "<group>"; };
+		8511383B302A2EAE00FCD8B0 /* SwipeActionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeActionsView.swift; sourceTree = "<group>"; };
 		85A71A2E3025FAD200F7BA74 /* CartStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartStore.swift; sourceTree = "<group>"; };
 		85A71A2F3025FAD200F7BA74 /* CounterStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterStore.swift; sourceTree = "<group>"; };
 		85A71A303025FAD200F7BA74 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
@@ -128,6 +146,29 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		85113832302A2E6400FCD8B0 /* FeedbackDemo */ = {
+			isa = PBXGroup;
+			children = (
+				8511382E302A2E6400FCD8B0 /* AlertDemoView.swift */,
+				8511382F302A2E6400FCD8B0 /* FeedbackDemoNavigation.swift */,
+				85113830302A2E6400FCD8B0 /* LoadingDemoView.swift */,
+				85113831302A2E6400FCD8B0 /* ToastDemoView.swift */,
+			);
+			path = FeedbackDemo;
+			sourceTree = "<group>";
+		};
+		8511383C302A2EAE00FCD8B0 /* ListFormDemo */ = {
+			isa = PBXGroup;
+			children = (
+				85113837302A2EAE00FCD8B0 /* EditableListView.swift */,
+				85113838302A2EAE00FCD8B0 /* FormDemoView.swift */,
+				85113839302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift */,
+				8511383A302A2EAE00FCD8B0 /* SearchableListView.swift */,
+				8511383B302A2EAE00FCD8B0 /* SwipeActionsView.swift */,
+			);
+			path = ListFormDemo;
+			sourceTree = "<group>";
+		};
 		85A71A323025FAD200F7BA74 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -204,6 +245,8 @@
 		85A71A4B3025FAD200F7BA74 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				8511383C302A2EAE00FCD8B0 /* ListFormDemo */,
+				85113832302A2E6400FCD8B0 /* FeedbackDemo */,
 				85A71C173028EC3600F7BA74 /* LayoutDemo */,
 				85A71AEC30279FB400F7BA74 /* NetworkDemo */,
 				85A71A703025FBBB00F7BA74 /* StorageDemo */,
@@ -383,6 +426,11 @@
 				85A71AE6302799FA00F7BA74 /* APIService.swift in Sources */,
 				85A71A783025FC8600F7BA74 /* StorageDemoNavigation.swift in Sources */,
 				85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */,
+				8511383D302A2EAE00FCD8B0 /* SearchableListView.swift in Sources */,
+				8511383E302A2EAE00FCD8B0 /* SwipeActionsView.swift in Sources */,
+				8511383F302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift in Sources */,
+				85113840302A2EAE00FCD8B0 /* EditableListView.swift in Sources */,
+				85113841302A2EAE00FCD8B0 /* FormDemoView.swift in Sources */,
 				85A71A513025FAD200F7BA74 /* CounterStore.swift in Sources */,
 				85A71A763025FC5100F7BA74 /* TodoListView.swift in Sources */,
 				85A71AF63027A0AF00F7BA74 /* NetworkDemoNavigation.swift in Sources */,
@@ -409,6 +457,10 @@
 				85A71A5F3025FAD200F7BA74 /* LocalStateView.swift in Sources */,
 				85A71C213028ED3E00F7BA74 /* ScrollLayoutView.swift in Sources */,
 				85A71A603025FAD200F7BA74 /* ObservableStoreView.swift in Sources */,
+				85113833302A2E6400FCD8B0 /* ToastDemoView.swift in Sources */,
+				85113834302A2E6400FCD8B0 /* LoadingDemoView.swift in Sources */,
+				85113835302A2E6400FCD8B0 /* FeedbackDemoNavigation.swift in Sources */,
+				85113836302A2E6400FCD8B0 /* AlertDemoView.swift in Sources */,
 				85A71A613025FAD200F7BA74 /* StateDemoNavigation.swift in Sources */,
 				85A71AF43027A08D00F7BA74 /* UserListView.swift in Sources */,
 				85A71A623025FAD200F7BA74 /* ExploreNavigation.swift in Sources */,
