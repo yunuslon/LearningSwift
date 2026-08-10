@@ -28,6 +28,12 @@ struct ContentView: View {
                     Image(systemName: "bubble.left.and.exclamationmark.bubble.right")
                     Text("Feedback")
                 }
+
+            AnimationDemoNavigation()
+                .tabItem {
+                    Image(systemName: "sparkles")
+                    Text("Animate")
+                }
             LayoutDemoNavigation()
                 .tabItem {
                     Image(systemName: "rectangle.3.group")

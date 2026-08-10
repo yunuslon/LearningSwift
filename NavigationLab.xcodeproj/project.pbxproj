@@ -16,6 +16,11 @@
 		8511383F302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113839302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift */; };
 		85113840302A2EAE00FCD8B0 /* EditableListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113837302A2EAE00FCD8B0 /* EditableListView.swift */; };
 		85113841302A2EAE00FCD8B0 /* FormDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113838302A2EAE00FCD8B0 /* FormDemoView.swift */; };
+		85113850302A32FC00FCD8B0 /* MatchedGeometryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511384C302A32FC00FCD8B0 /* MatchedGeometryView.swift */; };
+		85113851302A32FC00FCD8B0 /* AnimationDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511384A302A32FC00FCD8B0 /* AnimationDemoNavigation.swift */; };
+		85113852302A32FC00FCD8B0 /* TransitionDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511384E302A32FC00FCD8B0 /* TransitionDemoView.swift */; };
+		85113853302A32FC00FCD8B0 /* BasicAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511384B302A32FC00FCD8B0 /* BasicAnimationView.swift */; };
+		85113854302A32FC00FCD8B0 /* SpringAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511384D302A32FC00FCD8B0 /* SpringAnimationView.swift */; };
 		85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2E3025FAD200F7BA74 /* CartStore.swift */; };
 		85A71A513025FAD200F7BA74 /* CounterStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2F3025FAD200F7BA74 /* CounterStore.swift */; };
 		85A71A523025FAD200F7BA74 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A303025FAD200F7BA74 /* Item.swift */; };
@@ -76,6 +81,11 @@
 		85113839302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListFormDemoNavigation.swift; sourceTree = "<group>"; };
 		8511383A302A2EAE00FCD8B0 /* SearchableListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchableListView.swift; sourceTree = "<group>"; };
 		8511383B302A2EAE00FCD8B0 /* SwipeActionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeActionsView.swift; sourceTree = "<group>"; };
+		8511384A302A32FC00FCD8B0 /* AnimationDemoNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationDemoNavigation.swift; sourceTree = "<group>"; };
+		8511384B302A32FC00FCD8B0 /* BasicAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasicAnimationView.swift; sourceTree = "<group>"; };
+		8511384C302A32FC00FCD8B0 /* MatchedGeometryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchedGeometryView.swift; sourceTree = "<group>"; };
+		8511384D302A32FC00FCD8B0 /* SpringAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpringAnimationView.swift; sourceTree = "<group>"; };
+		8511384E302A32FC00FCD8B0 /* TransitionDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitionDemoView.swift; sourceTree = "<group>"; };
 		85A71A2E3025FAD200F7BA74 /* CartStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartStore.swift; sourceTree = "<group>"; };
 		85A71A2F3025FAD200F7BA74 /* CounterStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterStore.swift; sourceTree = "<group>"; };
 		85A71A303025FAD200F7BA74 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
@@ -169,6 +179,18 @@
 			path = ListFormDemo;
 			sourceTree = "<group>";
 		};
+		8511384F302A32FC00FCD8B0 /* AnimationDemo */ = {
+			isa = PBXGroup;
+			children = (
+				8511384A302A32FC00FCD8B0 /* AnimationDemoNavigation.swift */,
+				8511384B302A32FC00FCD8B0 /* BasicAnimationView.swift */,
+				8511384C302A32FC00FCD8B0 /* MatchedGeometryView.swift */,
+				8511384D302A32FC00FCD8B0 /* SpringAnimationView.swift */,
+				8511384E302A32FC00FCD8B0 /* TransitionDemoView.swift */,
+			);
+			path = AnimationDemo;
+			sourceTree = "<group>";
+		};
 		85A71A323025FAD200F7BA74 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -245,6 +267,7 @@
 		85A71A4B3025FAD200F7BA74 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				8511384F302A32FC00FCD8B0 /* AnimationDemo */,
 				8511383C302A2EAE00FCD8B0 /* ListFormDemo */,
 				85113832302A2E6400FCD8B0 /* FeedbackDemo */,
 				85A71C173028EC3600F7BA74 /* LayoutDemo */,
@@ -437,6 +460,11 @@
 				85A71A523025FAD200F7BA74 /* Item.swift in Sources */,
 				85A71A533025FAD200F7BA74 /* Step.swift in Sources */,
 				85A71A543025FAD200F7BA74 /* HomeDetailView.swift in Sources */,
+				85113850302A32FC00FCD8B0 /* MatchedGeometryView.swift in Sources */,
+				85113851302A32FC00FCD8B0 /* AnimationDemoNavigation.swift in Sources */,
+				85113852302A32FC00FCD8B0 /* TransitionDemoView.swift in Sources */,
+				85113853302A32FC00FCD8B0 /* BasicAnimationView.swift in Sources */,
+				85113854302A32FC00FCD8B0 /* SpringAnimationView.swift in Sources */,
 				85A71C193028EC6300F7BA74 /* StacksView.swift in Sources */,
 				85A71A553025FAD200F7BA74 /* ItemDetailView.swift in Sources */,
 				85A71A563025FAD200F7BA74 /* ItemListView.swift in Sources */,
