@@ -26,6 +26,13 @@
 		85113861302A361D00FCD8B0 /* ReusableComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511385B302A361D00FCD8B0 /* ReusableComponentView.swift */; };
 		85113862302A361D00FCD8B0 /* ViewBuilderDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8511385C302A361D00FCD8B0 /* ViewBuilderDemoView.swift */; };
 		85113863302A361D00FCD8B0 /* ComponentsDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85113859302A361D00FCD8B0 /* ComponentsDemoNavigation.swift */; };
+		857C8A6E302B775E00155009 /* AuthDemoNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A68302B775E00155009 /* AuthDemoNavigation.swift */; };
+		857C8A6F302B775E00155009 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A6B302B775E00155009 /* LoginView.swift */; };
+		857C8A70302B775E00155009 /* KeychainDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A6A302B775E00155009 /* KeychainDemoView.swift */; };
+		857C8A71302B775E00155009 /* ProtectedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A6C302B775E00155009 /* ProtectedView.swift */; };
+		857C8A72302B775E00155009 /* AuthFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A69302B775E00155009 /* AuthFlowView.swift */; };
+		857C8A74302B777300155009 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A73302B777300155009 /* KeychainService.swift */; };
+		857C8A76302B778700155009 /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A75302B778700155009 /* AuthStore.swift */; };
 		85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2E3025FAD200F7BA74 /* CartStore.swift */; };
 		85A71A513025FAD200F7BA74 /* CounterStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2F3025FAD200F7BA74 /* CounterStore.swift */; };
 		85A71A523025FAD200F7BA74 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A303025FAD200F7BA74 /* Item.swift */; };
@@ -96,6 +103,13 @@
 		8511385B302A361D00FCD8B0 /* ReusableComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReusableComponentView.swift; sourceTree = "<group>"; };
 		8511385C302A361D00FCD8B0 /* ViewBuilderDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewBuilderDemoView.swift; sourceTree = "<group>"; };
 		8511385D302A361D00FCD8B0 /* ViewModifierDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModifierDemoView.swift; sourceTree = "<group>"; };
+		857C8A68302B775E00155009 /* AuthDemoNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthDemoNavigation.swift; sourceTree = "<group>"; };
+		857C8A69302B775E00155009 /* AuthFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthFlowView.swift; sourceTree = "<group>"; };
+		857C8A6A302B775E00155009 /* KeychainDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainDemoView.swift; sourceTree = "<group>"; };
+		857C8A6B302B775E00155009 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		857C8A6C302B775E00155009 /* ProtectedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtectedView.swift; sourceTree = "<group>"; };
+		857C8A73302B777300155009 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		857C8A75302B778700155009 /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
 		85A71A2E3025FAD200F7BA74 /* CartStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartStore.swift; sourceTree = "<group>"; };
 		85A71A2F3025FAD200F7BA74 /* CounterStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterStore.swift; sourceTree = "<group>"; };
 		85A71A303025FAD200F7BA74 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
@@ -213,9 +227,22 @@
 			path = ComponentsDemo;
 			sourceTree = "<group>";
 		};
+		857C8A6D302B775E00155009 /* AuthDemo */ = {
+			isa = PBXGroup;
+			children = (
+				857C8A68302B775E00155009 /* AuthDemoNavigation.swift */,
+				857C8A69302B775E00155009 /* AuthFlowView.swift */,
+				857C8A6A302B775E00155009 /* KeychainDemoView.swift */,
+				857C8A6B302B775E00155009 /* LoginView.swift */,
+				857C8A6C302B775E00155009 /* ProtectedView.swift */,
+			);
+			path = AuthDemo;
+			sourceTree = "<group>";
+		};
 		85A71A323025FAD200F7BA74 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				857C8A75302B778700155009 /* AuthStore.swift */,
 				85A71A2E3025FAD200F7BA74 /* CartStore.swift */,
 				85A71A2F3025FAD200F7BA74 /* CounterStore.swift */,
 				85A71A303025FAD200F7BA74 /* Item.swift */,
@@ -289,6 +316,7 @@
 		85A71A4B3025FAD200F7BA74 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				857C8A6D302B775E00155009 /* AuthDemo */,
 				8511385E302A361D00FCD8B0 /* ComponentsDemo */,
 				8511384F302A32FC00FCD8B0 /* AnimationDemo */,
 				8511383C302A2EAE00FCD8B0 /* ListFormDemo */,
@@ -325,6 +353,7 @@
 		85A71A6D3025FB7B00F7BA74 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				857C8A73302B777300155009 /* KeychainService.swift */,
 				85A71A6E3025FB9000F7BA74 /* StorageService.swift */,
 				85A71AE5302799FA00F7BA74 /* APIService.swift */,
 			);
@@ -473,6 +502,7 @@
 				85A71A783025FC8600F7BA74 /* StorageDemoNavigation.swift in Sources */,
 				85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */,
 				8511383D302A2EAE00FCD8B0 /* SearchableListView.swift in Sources */,
+				857C8A74302B777300155009 /* KeychainService.swift in Sources */,
 				8511383E302A2EAE00FCD8B0 /* SwipeActionsView.swift in Sources */,
 				8511383F302A2EAE00FCD8B0 /* ListFormDemoNavigation.swift in Sources */,
 				85113840302A2EAE00FCD8B0 /* EditableListView.swift in Sources */,
@@ -481,6 +511,11 @@
 				85A71A763025FC5100F7BA74 /* TodoListView.swift in Sources */,
 				85A71AF63027A0AF00F7BA74 /* NetworkDemoNavigation.swift in Sources */,
 				85A71A523025FAD200F7BA74 /* Item.swift in Sources */,
+				857C8A6E302B775E00155009 /* AuthDemoNavigation.swift in Sources */,
+				857C8A6F302B775E00155009 /* LoginView.swift in Sources */,
+				857C8A70302B775E00155009 /* KeychainDemoView.swift in Sources */,
+				857C8A71302B775E00155009 /* ProtectedView.swift in Sources */,
+				857C8A72302B775E00155009 /* AuthFlowView.swift in Sources */,
 				85A71A533025FAD200F7BA74 /* Step.swift in Sources */,
 				85A71A543025FAD200F7BA74 /* HomeDetailView.swift in Sources */,
 				8511385F302A361D00FCD8B0 /* ViewModifierDemoView.swift in Sources */,
@@ -530,6 +565,7 @@
 				85A71A663025FAD200F7BA74 /* ContentView.swift in Sources */,
 				85A71A723025FBCC00F7BA74 /* AppStorageDemoView.swift in Sources */,
 				85A71A6C3025FB5D00F7BA74 /* TodoItem.swift in Sources */,
+				857C8A76302B778700155009 /* AuthStore.swift in Sources */,
 				85A71C1F3028ED1D00F7BA74 /* GeometryView.swift in Sources */,
 				85A71C1B3028ECB100F7BA74 /* FrameSizing.swift in Sources */,
 				85A71A673025FAD200F7BA74 /* NavigationLabApp.swift in Sources */,

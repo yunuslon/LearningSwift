@@ -23,6 +23,11 @@ struct ContentView: View {
             // Setiap TAB adalah "root screen" yang berdiri sendiri.
             // PENTING: tiap tab membungkus screen-nya dengan NavigationStack SENDIRI.
             // ~ Analog: tiap tab punya Stack.Navigator sendiri di React Navigation.
+            AuthDemoNavigation()
+                .tabItem {
+                    Image(systemName: "lock.shield")
+                    Text("Auth")
+                }
             FeedbackDemoNavigation()
                 .tabItem {
                     Image(systemName: "bubble.left.and.exclamationmark.bubble.right")
@@ -102,6 +107,7 @@ struct ContentView: View {
                     Image(systemName: "list.bullet.rectangle")
                     Text("List/Form")
                 }
+
         }
     }
 }
