@@ -36,6 +36,10 @@
 		857C8A80302B7FD000155009 /* PostsRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A7B302B7FD000155009 /* PostsRepositoryProtocol.swift */; };
 		857C8A81302B7FD000155009 /* MockPostsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A7D302B7FD000155009 /* MockPostsRepository.swift */; };
 		857C8A82302B7FD000155009 /* PostsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A7E302B7FD000155009 /* PostsRepository.swift */; };
+		857C8A8D302B853400155009 /* DIContainer+Registrations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A8B302B853300155009 /* DIContainer+Registrations.swift */; };
+		857C8A8E302B853400155009 /* Destination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A88302B853300155009 /* Destination.swift */; };
+		857C8A8F302B853400155009 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A8A302B853300155009 /* DIContainer.swift */; };
+		857C8A90302B853400155009 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A87302B853300155009 /* AppRouter.swift */; };
 		85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2E3025FAD200F7BA74 /* CartStore.swift */; };
 		85A71A513025FAD200F7BA74 /* CounterStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2F3025FAD200F7BA74 /* CounterStore.swift */; };
 		85A71A523025FAD200F7BA74 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A303025FAD200F7BA74 /* Item.swift */; };
@@ -116,6 +120,10 @@
 		857C8A7B302B7FD000155009 /* PostsRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostsRepositoryProtocol.swift; sourceTree = "<group>"; };
 		857C8A7D302B7FD000155009 /* MockPostsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPostsRepository.swift; sourceTree = "<group>"; };
 		857C8A7E302B7FD000155009 /* PostsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostsRepository.swift; sourceTree = "<group>"; };
+		857C8A87302B853300155009 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		857C8A88302B853300155009 /* Destination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Destination.swift; sourceTree = "<group>"; };
+		857C8A8A302B853300155009 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		857C8A8B302B853300155009 /* DIContainer+Registrations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DIContainer+Registrations.swift"; sourceTree = "<group>"; };
 		85A71A2E3025FAD200F7BA74 /* CartStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartStore.swift; sourceTree = "<group>"; };
 		85A71A2F3025FAD200F7BA74 /* CounterStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterStore.swift; sourceTree = "<group>"; };
 		85A71A303025FAD200F7BA74 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
@@ -262,6 +270,24 @@
 			path = Repositories;
 			sourceTree = "<group>";
 		};
+		857C8A89302B853300155009 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				857C8A87302B853300155009 /* AppRouter.swift */,
+				857C8A88302B853300155009 /* Destination.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		857C8A8C302B853300155009 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				857C8A8A302B853300155009 /* DIContainer.swift */,
+				857C8A8B302B853300155009 /* DIContainer+Registrations.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
 		85A71A323025FAD200F7BA74 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -362,6 +388,8 @@
 		85A71A4F3025FAD200F7BA74 /* NavigationLab */ = {
 			isa = PBXGroup;
 			children = (
+				857C8A89302B853300155009 /* Coordinator */,
+				857C8A8C302B853300155009 /* DI */,
 				857C8A7C302B7FD000155009 /* Protocols */,
 				857C8A7F302B7FD000155009 /* Repositories */,
 				85A71AE730279CAB00F7BA74 /* ViewModels */,
@@ -588,6 +616,10 @@
 				85A71A643025FAD200F7BA74 /* ProfileView.swift in Sources */,
 				85A71A653025FAD200F7BA74 /* SettingsView.swift in Sources */,
 				85A71AEE30279FCD00F7BA74 /* PostListView.swift in Sources */,
+				857C8A8D302B853400155009 /* DIContainer+Registrations.swift in Sources */,
+				857C8A8E302B853400155009 /* Destination.swift in Sources */,
+				857C8A8F302B853400155009 /* DIContainer.swift in Sources */,
+				857C8A90302B853400155009 /* AppRouter.swift in Sources */,
 				85A71A6A3025FB3600F7BA74 /* UserProfile.swift in Sources */,
 				85A71A743025FC1A00F7BA74 /* CodableDemoView.swift in Sources */,
 				85A71A663025FAD200F7BA74 /* ContentView.swift in Sources */,
