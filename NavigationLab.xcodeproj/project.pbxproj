@@ -33,6 +33,9 @@
 		857C8A72302B775E00155009 /* AuthFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A69302B775E00155009 /* AuthFlowView.swift */; };
 		857C8A74302B777300155009 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A73302B777300155009 /* KeychainService.swift */; };
 		857C8A76302B778700155009 /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A75302B778700155009 /* AuthStore.swift */; };
+		857C8A80302B7FD000155009 /* PostsRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A7B302B7FD000155009 /* PostsRepositoryProtocol.swift */; };
+		857C8A81302B7FD000155009 /* MockPostsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A7D302B7FD000155009 /* MockPostsRepository.swift */; };
+		857C8A82302B7FD000155009 /* PostsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857C8A7E302B7FD000155009 /* PostsRepository.swift */; };
 		85A71A503025FAD200F7BA74 /* CartStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2E3025FAD200F7BA74 /* CartStore.swift */; };
 		85A71A513025FAD200F7BA74 /* CounterStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A2F3025FAD200F7BA74 /* CounterStore.swift */; };
 		85A71A523025FAD200F7BA74 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A71A303025FAD200F7BA74 /* Item.swift */; };
@@ -110,6 +113,9 @@
 		857C8A6C302B775E00155009 /* ProtectedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtectedView.swift; sourceTree = "<group>"; };
 		857C8A73302B777300155009 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
 		857C8A75302B778700155009 /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
+		857C8A7B302B7FD000155009 /* PostsRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostsRepositoryProtocol.swift; sourceTree = "<group>"; };
+		857C8A7D302B7FD000155009 /* MockPostsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPostsRepository.swift; sourceTree = "<group>"; };
+		857C8A7E302B7FD000155009 /* PostsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostsRepository.swift; sourceTree = "<group>"; };
 		85A71A2E3025FAD200F7BA74 /* CartStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartStore.swift; sourceTree = "<group>"; };
 		85A71A2F3025FAD200F7BA74 /* CounterStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterStore.swift; sourceTree = "<group>"; };
 		85A71A303025FAD200F7BA74 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
@@ -239,6 +245,23 @@
 			path = AuthDemo;
 			sourceTree = "<group>";
 		};
+		857C8A7C302B7FD000155009 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				857C8A7B302B7FD000155009 /* PostsRepositoryProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		857C8A7F302B7FD000155009 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				857C8A7D302B7FD000155009 /* MockPostsRepository.swift */,
+				857C8A7E302B7FD000155009 /* PostsRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
 		85A71A323025FAD200F7BA74 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -339,6 +362,8 @@
 		85A71A4F3025FAD200F7BA74 /* NavigationLab */ = {
 			isa = PBXGroup;
 			children = (
+				857C8A7C302B7FD000155009 /* Protocols */,
+				857C8A7F302B7FD000155009 /* Repositories */,
 				85A71AE730279CAB00F7BA74 /* ViewModels */,
 				85A71A6D3025FB7B00F7BA74 /* Services */,
 				85A71A323025FAD200F7BA74 /* Models */,
@@ -512,6 +537,9 @@
 				85A71AF63027A0AF00F7BA74 /* NetworkDemoNavigation.swift in Sources */,
 				85A71A523025FAD200F7BA74 /* Item.swift in Sources */,
 				857C8A6E302B775E00155009 /* AuthDemoNavigation.swift in Sources */,
+				857C8A80302B7FD000155009 /* PostsRepositoryProtocol.swift in Sources */,
+				857C8A81302B7FD000155009 /* MockPostsRepository.swift in Sources */,
+				857C8A82302B7FD000155009 /* PostsRepository.swift in Sources */,
 				857C8A6F302B775E00155009 /* LoginView.swift in Sources */,
 				857C8A70302B775E00155009 /* KeychainDemoView.swift in Sources */,
 				857C8A71302B775E00155009 /* ProtectedView.swift in Sources */,

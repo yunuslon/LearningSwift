@@ -8,37 +8,34 @@
 import Foundation
 
 // ============================================================================
-// PostsViewModel = layer antara View dan APIService (MVVM pattern).
+// PostsViewModel = layer antara View dan Data Source (MVVM pattern).
 //
-// ~ Analog TypeScript (custom hook):
-//   function usePostsViewModel() {
-//     const [state, setState] = useState<LoadState>({ type: 'idle' })
-//     const loadPosts = async () => { ... }
-//     return { state, loadPosts }
+// PERUBAHAN LEVEL 1 (Architecture):
+//   SEBELUM: ViewModel langsung panggil APIService (hardcode, tidak testable)
+//   SESUDAH: ViewModel terima PROTOCOL (abstraksi) → bisa inject apapun
+//
+// ~ Analog TypeScript (SEBELUM):
+//   class PostsViewModel {
+//     async loadPosts() {
+//       const posts = await apiService.fetch('/posts')  // ← hardcode
+//     }
 //   }
 //
-// Kenapa ViewModel terpisah dari View?
-//   - View hanya urusan tampilan (render)
-//   - ViewModel urusan logika (fetch, state, transform)
-//   - Mudah di-test
-//   - Bisa dipakai ulang di View lain
+// ~ Analog TypeScript (SESUDAH):
+//   class PostsViewModel {
+//     constructor(private repository: IPostsRepository) {}  // ← inject interface
+//     async loadPosts() {
+//       const posts = await this.repository.fetchAll()      // ← pakai abstraksi
+//     }
+//   }
 //
-// CATATAN nama file: file ini bernama `PostViewModel.swift` tapi class-nya
-// `PostsViewModel` (jamak). Di Swift nama file TIDAK harus sama dengan nama
-// class — berbeda dengan Java yang wajib 1 file = 1 public class.
+// KEUNTUNGAN:
+//   1. Testable: inject MockRepository → test tanpa network
+//   2. Swappable: ganti data source tanpa ubah ViewModel
+//   3. SOLID - D: depend on abstraction, not implementation
 //
-// `@Observable` = store reaktif — property berubah → View yang membaca re-render.
-// `@MainActor`  = SEMUA method class ini dipaksa jalan di MAIN THREAD.
-//
-// @MainActor sangat penting di sini:
-//   - URLSession fetch selesai di BACKGROUND thread
-//   - Kalau state di-update dari background → SwiftUI crash/warning:
-//     "Publishing changes from background threads is not allowed"
-//   - @MainActor menjamin `state = .loaded(...)` selalu di main thread
-//
-// ~ Analog TypeScript:
-//   Di JS tidak perlu pikir thread (single-threaded event loop).
-//   Di RN semua setState otomatis kembali ke main thread lewat bridge.
+// `@Observable` = store reaktif — property berubah → View re-render.
+// `@MainActor` = semua method jalan di main thread (aman update UI).
 // ============================================================================
 @MainActor
 @Observable
@@ -47,8 +44,7 @@ class PostsViewModel {
     // =========================================================================
     // LoadState = enum yang merepresentasikan semua kemungkinan state loading.
     // Pattern ini menggantikan 3 state terpisah (isLoading, data, error)
-    // — lebih aman karena TIDAK mungkin ada kombinasi yang mustahil
-    // (misal: isLoading=true DAN error="..." sekaligus).
+    // — lebih aman karena TIDAK mungkin ada kombinasi yang mustahil.
     //
     // ~ Analog TypeScript discriminated union:
     //   type LoadState =
@@ -56,10 +52,6 @@ class PostsViewModel {
     //     | { type: 'loading' }
     //     | { type: 'loaded'; posts: Post[] }
     //     | { type: 'error'; message: string }
-    //
-    // Keuntungan enum vs 3 variabel terpisah:
-    //   - Compiler memaksa handle semua case (switch harus exhaustive)
-    //   - Tidak ada state yang saling bertentangan
     // =========================================================================
     enum LoadState {
         case idle                    // belum mulai (initial)
@@ -68,60 +60,61 @@ class PostsViewModel {
         case error(String)           // gagal, bawa pesan error (associated value)
     }
 
-    // State utama — View akan switch berdasarkan ini.
-    // `var` karena nilainya berubah terus. `private(set)` bisa dipakai
-    // kalau mau mencegah View menulis langsung.
-    // ~ Analog: const [state, setState] = useState<LoadState>({ type: 'idle' })
+    // --- Dependencies (injected) ---
+    // ViewModel TIDAK tahu implementasi konkret — hanya tahu protocol.
+    // `private let` = tidak bisa diubah setelah init, dan tidak bisa diakses dari luar.
+    // ~ Analog: private readonly repository: IPostsRepository (TypeScript)
+    private let repository: PostsRepositoryProtocol
+
+    // --- State ---
+    // View akan switch berdasarkan ini.
     var state: LoadState = .idle
 
     // =========================================================================
-    // loadPosts() — fetch semua posts dari API.
+    // INIT — Dependency Injection via constructor.
     //
-    // `async` = function ini asynchronous, boleh pakai `await` di dalamnya.
-    // ~ Analog: async function loadPosts(): Promise<void>
+    // ~ Analog TypeScript:
+    //   constructor(repository: IPostsRepository = new PostsRepository()) {
+    //     this.repository = repository
+    //   }
     //
-    // Dipanggil dari `.task` di View (auto-cancel saat view hilang)
-    // dan dari `.refreshable` (pull-to-refresh).
+    // Default value = PostsRepository() → production pakai concrete.
+    // Test override = MockPostsRepository() → test pakai fake.
+    //
+    // Ini pattern "Poor Man's DI" — inject lewat init parameter.
+    // Level 2 nanti pakai DI Container yang resolve otomatis.
+    // =========================================================================
+    init(repository: PostsRepositoryProtocol = PostsRepository()) {
+        self.repository = repository
+    }
+
+    // =========================================================================
+    // loadPosts() — fetch semua posts via repository.
+    //
+    // SEBELUM: let posts: [Post] = try await APIService.fetch(path: "/posts")
+    // SESUDAH: let posts = try await repository.fetchAll()
+    //
+    // ViewModel TIDAK peduli data dari mana — API, cache, mock, database.
+    // Repository yang putuskan.
     // =========================================================================
     func loadPosts() async {
-        // Set loading state sebelum fetch dimulai.
-        // ~ Analog: setState({ type: 'loading' })
         state = .loading
 
         do {
-            // `try await` = tunggu response, throw jika error.
-            // Generic inference: karena return type di-assign ke `[Post]`,
-            // compiler tahu T = [Post] — tidak perlu tulis APIService.fetch<[Post]>.
-            // ~ Analog: const posts = await api.fetch<Post[]>('/posts')
-            let posts: [Post] = try await APIService.fetch(path: "/posts")
-
-            // Update state dengan data yang berhasil di-fetch.
-            // ~ Analog: setState({ type: 'loaded', posts })
+            // Panggil protocol method — implementasi bisa berbeda.
+            // Production: PostsRepository → APIService → Internet
+            // Test: MockPostsRepository → return data fake langsung
+            let posts = try await repository.fetchAll()
             state = .loaded(posts)
-
         } catch {
-            // Tangkap error apapun (APIError atau URLError) dan update state.
-            // `error.localizedDescription` = pesan human-readable.
-            // ~ Analog: setState({ type: 'error', message: error.message })
             state = .error(error.localizedDescription)
         }
     }
 
     // =========================================================================
-    // loadPost(id:) — fetch 1 post berdasarkan ID (untuk DEMO detail via API).
-    //
-    // Catatan: PostDetailView di project ini MENERIMA Post langsung dari
-    // NavigationLink (tidak perlu fetch ulang). Function ini menunjukkan
-    // pola "fetch by id" untuk kasus nyata di mana detail screen hanya
-    // punya id (misal deep link) dan harus fetch datanya sendiri.
-    //
-    // `async throws` + return Post = caller WAJIB handle error (do/catch)
-    // dan mendapat Post sebagai hasil.
-    // ~ Analog: async function loadPost(id: number): Promise<Post>
+    // loadPost(id:) — fetch 1 post berdasarkan ID.
     // =========================================================================
     func loadPost(id: Int) async throws -> Post {
-        // `\(id)` = string interpolation untuk membangun path dinamis.
-        // ~ Analog: `/posts/${id}` di TypeScript template literal.
-        return try await APIService.fetch(path: "/posts/\(id)")
+        return try await repository.fetchById(id: id)
     }
 }
