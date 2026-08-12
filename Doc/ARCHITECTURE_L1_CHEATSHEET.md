@@ -127,6 +127,14 @@ struct PostsViewModelTests {
 5. Add test files ke target
 6. `Cmd+U` = run all tests
 
+**⚠️ Target Membership (PENTING):**
+- Saat Add Files, Xcode auto-centang main target — ini SALAH untuk test files
+- Test files HANYA boleh di test target, BUKAN main app target
+- Cara cek: klik file → File Inspector (panel kanan) → Target Membership
+- ❌ `NavigationLab` (uncheck!)
+- ✅ `NavigationLabTests` (check)
+- Kalau salah → error: `No such module 'Testing'`
+
 ## Aturan
 
 1. ViewModel tidak boleh langsung panggil APIService

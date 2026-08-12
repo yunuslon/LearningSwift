@@ -28,6 +28,12 @@ struct ContentView: View {
                     Image(systemName: "lock.shield")
                     Text("Auth")
                 }
+
+            RealtimeDemoNavigation()
+                .tabItem {
+                    Image(systemName: "chart.line.uptrend.xyaxis")
+                    Text("Realtime")
+                }
             FeedbackDemoNavigation()
                 .tabItem {
                     Image(systemName: "bubble.left.and.exclamationmark.bubble.right")

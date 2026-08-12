@@ -237,7 +237,16 @@ Test files (`NavigationLabTests/`) perlu **Test Target** di Xcode project:
 3. Framework: **Swift Testing** (bukan XCTest — lebih modern)
 4. Pastikan **Host Application**: `NavigationLab`
 5. Drag file `PostsViewModelTests.swift` dan `KeychainServiceTests.swift` ke target ini
-6. **Cmd+U** untuk run semua test
+6. **Cmd+U** = run all tests
+
+**PENTING — Target Membership:**
+- Test files (.swift di NavigationLabTests/) harus **HANYA** di test target
+- JANGAN centang main app target `NavigationLab` untuk file test
+- Cara cek: klik file → File Inspector (panel kanan) → Target Membership
+- ❌ `NavigationLab` (uncheck)
+- ✅ `NavigationLabTests` (check)
+
+Kalau test files masuk ke main target → error `Unable to resolve module dependency: 'Testing'` karena framework Testing hanya tersedia di Unit Testing Bundle.
 
 **Alternatif:** Kalau test target sudah ada (Xcode kadang buat otomatis), langsung Add Files ke target yang ada.
 
