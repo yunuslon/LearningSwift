@@ -24,8 +24,13 @@ class UsersViewModel {
 
     var state: LoadState = .idle
 
-    func loadUsers() async {
-        state = .loading
+    func loadUsers(isRefreshing: Bool = false) async {
+        // Hanya tampilkan .loading pada INITIAL load, bukan saat refresh.
+        // Kalau refresh: data lama tetap tampil, loading indicator dari .refreshable.
+        if !isRefreshing {
+            state = .loading
+        }
+
         do {
             let users: [User] = try await APIService.fetch(path: "/users")
             state = .loaded(users)

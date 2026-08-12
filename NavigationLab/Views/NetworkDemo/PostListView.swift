@@ -72,7 +72,7 @@ struct PostListView: View {
                 // Closure bersifat `async` → bisa `await` langsung.
                 // ~ Analog: onRefresh di FlatList RN.
                 .refreshable {
-                    await viewModel.loadPosts()
+                    await viewModel.loadPosts(isRefreshing: true)
                 }
 
             // --- ERROR: fetch gagal ---

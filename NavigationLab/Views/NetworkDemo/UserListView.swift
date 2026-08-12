@@ -73,7 +73,7 @@ struct UserListView: View {
                 // Closure async → bisa `await` langsung.
                 // ~ Analog: refreshControl / onRefresh di FlatList RN.
                 .refreshable {
-                    await viewModel.loadUsers()
+                    await viewModel.loadUsers(isRefreshing: true)
                 }
 
             // --- ERROR: fetch gagal ---

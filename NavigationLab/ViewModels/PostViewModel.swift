@@ -83,10 +83,15 @@ class PostsViewModel {
     // Dipanggil dari `.task` di View (auto-cancel saat view hilang)
     // dan dari `.refreshable` (pull-to-refresh).
     // =========================================================================
-    func loadPosts() async {
+    func loadPosts(isRefreshing: Bool = false) async {
         // Set loading state sebelum fetch dimulai.
         // ~ Analog: setState({ type: 'loading' })
-        state = .loading
+
+        // Hanya tampilkan .loading pada INITIAL load, bukan saat refresh.
+        // Kalau refresh: data lama tetap tampil, loading indicator dari .refreshable.
+        if !isRefreshing {
+            state = .loading
+        }
 
         do {
             // `try await` = tunggu response, throw jika error.
